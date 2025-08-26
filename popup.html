@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Reel Truth Detector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Reel Truth Detector</h1>
+    <div id="status">Analyzing current reel...</div>
+    <div id="result">
+      <div class="verdict" id="verdict">❓ Unknown</div>
+      <div class="confidence" id="confidence">Confidence: --%</div>
+      <div class="explanation" id="explanation">Processing content...</div>
+    </div>
+    <button id="verify-btn">Verify This Reel</button>
+    <div class="settings">
+      <label>
+        <input type="checkbox" id="auto-verify"> Auto-verify all reels
+      </label>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
